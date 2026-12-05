@@ -7,6 +7,8 @@ enough breaks, shelves tip over and pieces that fall off the stone base break
 on the ground. Balls can be dropped one after another. Smash every target
 before the balls run out.
 
+**Play:** https://senihyildirim.github.io/drop-smash/
+
 Three levels: Easy, Medium and Hard.
 
 ## Run locally
